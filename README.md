@@ -7,6 +7,8 @@
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/de9325ec-63e9-436d-b284-726ebc141af3
+This is the website link 
+https://sana-arts.vercel.app
 
 ## Run Locally
 
